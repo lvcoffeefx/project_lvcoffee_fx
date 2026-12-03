@@ -4,19 +4,19 @@
     "type": "split",
     "children": [
       {
-        "id": "922bdd2706effff1",
+        "id": "bb2cadbde93eca44",
         "type": "tabs",
         "children": [
           {
-            "id": "7aa0f286e8337a13",
+            "id": "1f5c92f7f6064e22",
             "type": "leaf",
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "docs_diagrams/folder_hierarchy.md"
+                "file": "docs_diagrams/db_erdiagram.md"
               },
               "icon": "excalidraw-icon",
-              "title": "folder_hierarchy"
+              "title": "db_erdiagram"
             }
           }
         ]
@@ -185,21 +185,26 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "7aa0f286e8337a13",
+  "active": "1f5c92f7f6064e22",
   "lastOpenFiles": [
-    "docs_diagrams/db_erdiagram.md",
     "docs_diagrams/folder_hierarchy.md",
-    "docs_diagrams/ui_wireframes.md",
-    "docs_diagrams/moderation_sync.md",
-    "docs_diagrams/materials_archives.md",
     "docs_diagrams/main_architecture.md",
-    "docs_diagrams/material/logo_postgresqllvcoffee_fx.png",
-    "docs_diagrams/material/logo_archive_lvcoffee_fx.png",
+    "docs_diagrams/materials_archives.md",
+    "docs_diagrams/moderation_sync.md",
+    "docs_diagrams/ui_wireframes.md",
+    "pfp_tgbot_lvcoffee_fx [206A95C].png",
+    "docs_diagrams/material/pfp_tgbot_lvcoffee_fx [206A95C].png",
+    "profile_dsbot_lvcoffee_fx.png",
+    "docs_diagrams/material/profile_dsbot_lvcoffee_fx.png",
+    "docs_diagrams/db_erdiagram.md",
+    "watermark_lvcoffee_fx.png",
+    "logo_cloud_lvcoffee_fx.png",
+    "pfp_tgbot_lvcoffee_fx (2).png",
+    "logo_telegram_lvcoffee_fx.png",
+    "pfp_dsbot_lvcoffee_fx.png",
+    "logo_zipfile_lvcoffee_fx.png",
     "logo_lvcoffee_fx [2EF111C].png.md",
-    "docs_diagrams/material/logo_lvcoffee_fx [2EF111C].png",
     "docs_diagrams/material",
-    "docs_diagrams/db_erdiagram.png",
-    "docs_diagrams/docs_diagrams_material/logo_lvcoffee_fx [2EF111C].png",
     "docs_diagrams/docs_diagrams_material",
     "terraria_db_erd.excalidraw.md",
     "docs_diagrams/db_erdiagram.canvas",
