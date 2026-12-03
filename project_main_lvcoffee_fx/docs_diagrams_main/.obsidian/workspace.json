@@ -1,0 +1,209 @@
+{
+  "main": {
+    "id": "ea22bb909fc00f3c",
+    "type": "split",
+    "children": [
+      {
+        "id": "922bdd2706effff1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7aa0f286e8337a13",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "docs_diagrams/db_erdiagram.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "db_erdiagram"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "26c2efb7380e419c",
+    "type": "split",
+    "children": [
+      {
+        "id": "4344b49d3742cde3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1105f1cc960fb004",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "36de43328da48384",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "84a5a3d65d13d148",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "c83a5ad248ba4987",
+    "type": "split",
+    "children": [
+      {
+        "id": "5181a799d4493ba8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "32d70d9cc7e21917",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "aa3c838fa0084758",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "dd8469ca69fa29be",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "7308b9efd9a1b004",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "5ebf472879a6be6d",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "docs_diagrams/db_erdiagram.canvas",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-excalidraw-plugin:New drawing": false
+    }
+  },
+  "active": "7aa0f286e8337a13",
+  "lastOpenFiles": [
+    "docs_diagrams/folder_hierarchy.md",
+    "docs_diagrams/db_erdiagram.md",
+    "docs_diagrams/ui_wireframes.md",
+    "docs_diagrams/moderation_sync.md",
+    "docs_diagrams/materials_archives.md",
+    "docs_diagrams/main_architecture.md",
+    "docs_diagrams/material/logo_postgresqllvcoffee_fx.png",
+    "docs_diagrams/material/logo_archive_lvcoffee_fx.png",
+    "logo_lvcoffee_fx [2EF111C].png.md",
+    "docs_diagrams/material/logo_lvcoffee_fx [2EF111C].png",
+    "docs_diagrams/material",
+    "docs_diagrams/db_erdiagram.png",
+    "docs_diagrams/docs_diagrams_material/logo_lvcoffee_fx [2EF111C].png",
+    "docs_diagrams/docs_diagrams_material",
+    "terraria_db_erd.excalidraw.md",
+    "docs_diagrams/db_erdiagram.canvas",
+    "Welcome.md",
+    "docs_diagrams"
+  ]
+}
