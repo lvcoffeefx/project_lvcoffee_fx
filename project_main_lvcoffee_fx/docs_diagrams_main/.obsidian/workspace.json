@@ -13,10 +13,10 @@
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "docs_diagrams/db_erdiagram.md"
+                "file": "docs_diagrams/folder_hierarchy.md"
               },
               "icon": "excalidraw-icon",
-              "title": "db_erdiagram"
+              "title": "folder_hierarchy"
             }
           }
         ]
@@ -187,8 +187,8 @@
   },
   "active": "7aa0f286e8337a13",
   "lastOpenFiles": [
-    "docs_diagrams/folder_hierarchy.md",
     "docs_diagrams/db_erdiagram.md",
+    "docs_diagrams/folder_hierarchy.md",
     "docs_diagrams/ui_wireframes.md",
     "docs_diagrams/moderation_sync.md",
     "docs_diagrams/materials_archives.md",
