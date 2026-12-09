@@ -17,7 +17,7 @@ TELEGRAM BOT PFP DESIGN ^ugLwH8A1
 ## Embedded Files
 9b90e7986a8597a447c22e22509f85d0b304334a: [[profile_dsbot_lvcoffee_fx.png]]
 
-7e54a70a840891315082b97dfa4fd7aaf5d3e014: [[pfp_tgbot_lvcoffee_fx [206A95C].png]]
+7e54a70a840891315082b97dfa4fd7aaf5d3e014: [[pfp_tgbot_lvcoffee_fx.png]]
 
 %%
 ## Drawing
