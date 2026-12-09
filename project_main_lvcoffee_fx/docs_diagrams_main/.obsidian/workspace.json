@@ -13,10 +13,10 @@
             "state": {
               "type": "excalidraw",
               "state": {
-                "file": "docs_diagrams/main_architecture.md"
+                "file": "docs_diagrams/db_erdiagram.md"
               },
               "icon": "excalidraw-icon",
-              "title": "main_architecture"
+              "title": "db_erdiagram"
             }
           }
         ]
@@ -187,16 +187,16 @@
   },
   "active": "1f5c92f7f6064e22",
   "lastOpenFiles": [
+    "docs_diagrams/folder_hierarchy.md",
+    "docs_diagrams/main_architecture.md",
+    "docs_diagrams/materials_archives.md",
     "docs_diagrams/moderation_sync.md",
     "docs_diagrams/ui_wireframes.md",
-    "pfp_tgbot_lvcoffee_fx.png",
-    "profile_dsbot_lvcoffee_fx.png",
-    "docs_diagrams/main_architecture.md",
-    "docs_diagrams/folder_hierarchy.md",
-    "docs_diagrams/db_erdiagram.md",
-    "docs_diagrams/materials_archives.md",
+    "pfp_tgbot_lvcoffee_fx [206A95C].png",
     "docs_diagrams/material/pfp_tgbot_lvcoffee_fx [206A95C].png",
+    "profile_dsbot_lvcoffee_fx.png",
     "docs_diagrams/material/profile_dsbot_lvcoffee_fx.png",
+    "docs_diagrams/db_erdiagram.md",
     "watermark_lvcoffee_fx.png",
     "logo_cloud_lvcoffee_fx.png",
     "pfp_tgbot_lvcoffee_fx (2).png",
